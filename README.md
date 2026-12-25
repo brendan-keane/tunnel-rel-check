@@ -1,0 +1,1 @@
+Validates SSH tunnel release changelog entries from stdin, atomically writes the latest tag to a temp file, and signals errors via exit code and stderr.
