@@ -1,0 +1,7 @@
+# brendan-keane/tunnel-rel-check
+node_modules/
+dist/
+*.bak
+*.swp
+*.log
+.DS_Store
